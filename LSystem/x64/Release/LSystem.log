@@ -1,0 +1,6 @@
+﻿  main.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 845 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  LSystem.vcxproj -> C:\Users\Pradnesh Kshirsagar\Desktop\Projects\C++\LSystem\x64\Release\LSystem.exe
